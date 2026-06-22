@@ -4,6 +4,7 @@
   (names blocking_sync dynamic stubs))
  (name basement)
  (public_name basement)
+ (flags (:standard -w -69-32))
  (ocamlopt_flags
   :standard
   (:include ocamlopt-flags))

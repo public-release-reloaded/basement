@@ -92,7 +92,7 @@ CAMLweakdef value caml_atomic_lxor_stub(value ref, value incr) {
 
 CAMLprim value basement_domain_self_index(value unit) {
   (void)unit;
-  return Val_long(caml_state->id);
+  return Val_long(Caml_state->id);
 }
 
 CAMLprim value caml_is_runtime5_stub(value unit) {
